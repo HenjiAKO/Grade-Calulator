@@ -1,0 +1,11 @@
+D:\School_Files\MACASILHIG-CS301A\Comprog\StudentGradeApplication\StudentGradeApplication\obj\Debug\StudentGradeApplication.csproj.AssemblyReference.cache
+D:\School_Files\MACASILHIG-CS301A\Comprog\StudentGradeApplication\StudentGradeApplication\obj\Debug\StudentGradeApplication.Form1.resources
+D:\School_Files\MACASILHIG-CS301A\Comprog\StudentGradeApplication\StudentGradeApplication\obj\Debug\StudentGradeApplication.Properties.Resources.resources
+D:\School_Files\MACASILHIG-CS301A\Comprog\StudentGradeApplication\StudentGradeApplication\obj\Debug\StudentGradeApplication.csproj.GenerateResource.cache
+D:\School_Files\MACASILHIG-CS301A\Comprog\StudentGradeApplication\StudentGradeApplication\obj\Debug\StudentGradeApplication.csproj.CoreCompileInputs.cache
+D:\School_Files\MACASILHIG-CS301A\Comprog\StudentGradeApplication\StudentGradeApplication\bin\Debug\StudentGradeApplication.exe.config
+D:\School_Files\MACASILHIG-CS301A\Comprog\StudentGradeApplication\StudentGradeApplication\bin\Debug\StudentGradeApplication.exe
+D:\School_Files\MACASILHIG-CS301A\Comprog\StudentGradeApplication\StudentGradeApplication\bin\Debug\StudentGradeApplication.pdb
+D:\School_Files\MACASILHIG-CS301A\Comprog\StudentGradeApplication\StudentGradeApplication\obj\Debug\StudentGradeApplication.exe
+D:\School_Files\MACASILHIG-CS301A\Comprog\StudentGradeApplication\StudentGradeApplication\obj\Debug\StudentGradeApplication.pdb
+D:\School_Files\MACASILHIG-CS301A\Comprog\StudentGradeApplication\StudentGradeApplication\obj\Debug\StudentGradeApplication.exe.config
